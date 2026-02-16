@@ -1,0 +1,61 @@
+{
+  "name": "tripkashmir",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TripKashmir Marketplace - Frontend Application (React + Vite)",
+  "type": "module",
+  "homepage": "https://tripkashmir.in",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^1.9.5",
+    "axios": "^1.4.0",
+    "crypto-js": "^4.1.1",
+    "date-fns": "^2.30.0",
+    "formik": "^2.4.2",
+    "jwt-decode": "^3.1.2",
+    "lodash": "^4.17.21",
+    "mapbox-gl": "^2.15.0",
+    "moment": "^2.29.4",
+    "razorpay": "^2.8.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-helmet": "^6.1.0",
+    "react-icons": "^4.10.1",
+    "react-map-gl": "^7.0.0",
+    "react-redux": "^8.1.1",
+    "react-router-dom": "^6.14.0",
+    "react-toastify": "^9.1.2",
+    "redux": "^4.2.1",
+    "socket.io-client": "^4.6.1",
+    "swiper": "^9.4.1",
+    "yup": "^1.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "prettier": "^3.0.0",
+    "vite": "^7.2.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

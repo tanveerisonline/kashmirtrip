@@ -1,0 +1,531 @@
+/* Disputes Page Styles */
+
+.disputes-page {
+  padding: 40px 0;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.disputes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.disputes-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Filters */
+.disputes-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Disputes List */
+.disputes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dispute-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 20px;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 3px solid #ff6b35;
+}
+
+.dispute-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dispute-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.dispute-id {
+  font-size: 12px;
+  color: #999;
+  margin: 0 0 8px 0;
+}
+
+.dispute-desc {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.dispute-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.open {
+  background: #ffe0e0;
+  color: #d32f2f;
+}
+
+.status-badge.in_review {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status-badge.resolved {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.status-badge.closed {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.created-date {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+}
+
+.view-btn {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #0052a3;
+}
+
+/* Raise Dispute */
+.raise-dispute {
+  padding: 40px 0;
+  background: linear-gradient(135deg, #0066cc, #ff6b35);
+  min-height: 100vh;
+}
+
+.dispute-form-wrapper {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.form-header svg {
+  margin-bottom: 15px;
+}
+
+.form-header h1 {
+  margin: 15px 0 5px 0;
+  color: #ff6b35;
+}
+
+.form-header p {
+  color: #666;
+  margin: 0;
+}
+
+.dispute-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-section h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+}
+
+.section-hint {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+}
+
+.file-upload {
+  border: 2px dashed #ddd;
+  border-radius: 4px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-upload:hover {
+  border-color: #0066cc;
+  background: #f0f7ff;
+}
+
+.file-upload input {
+  display: none;
+}
+
+.file-upload span {
+  display: block;
+  color: #666;
+  font-size: 14px;
+}
+
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.file-list p {
+  margin: 0;
+  font-size: 13px;
+  color: #0066cc;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 12px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* Dispute Detail */
+.dispute-detail-page {
+  padding: 40px 0;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.dispute-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.detail-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.detail-section {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info-item .label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.info-item .value {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.evidence-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #0066cc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.evidence-item:hover {
+  background: #e8f5e9;
+}
+
+.messages-list {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message-item {
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.message-item .sender {
+  margin: 0 0 5px 0;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.message-item .message-text {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.message-item .timestamp {
+  margin: 0;
+  font-size: 11px;
+  color: #999;
+}
+
+.message-input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message-input-section textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+/* Sidebar */
+.dispute-actions-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.actions-section,
+.timeline-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.actions-section h3,
+.timeline-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+}
+
+.btn-full {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.info-text {
+  background: #f0f7ff;
+  color: #0066cc;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin: 0;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+.timeline-item p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.timeline-item p:first-child {
+  font-weight: 600;
+}
+
+.timeline-item .date {
+  color: #999;
+  font-size: 11px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  background: #ddd;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.timeline-item.completed::before {
+  background: #28a745;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 8px;
+  color: #999;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dispute-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .dispute-actions-sidebar {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dispute-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dispute-meta,
+  .view-btn {
+    grid-column: 1 / -1;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dispute-actions-sidebar {
+    grid-template-columns: 1fr;
+  }
+}
